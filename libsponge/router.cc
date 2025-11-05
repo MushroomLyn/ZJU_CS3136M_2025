@@ -10,9 +10,6 @@ using namespace std;
 // (1) which interface to send it out on, and
 // (2) what next hop address to send it to.
 
-// For Lab 6, please replace with a real implementation that passes the
-// automated checks run by `make check_lab6`.
-
 // You will need to add private members to the class declaration in `router.hh`
 
 template <typename... Targs>
